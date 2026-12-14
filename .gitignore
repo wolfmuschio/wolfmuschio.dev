@@ -1,0 +1,27 @@
+# GitHub Pages publishes every committed file, so keep anything that is not the site out.
+
+# Tool and editor folders
+.claude/
+.vscode/
+.idea/
+
+# Notes, drafts and working files
+notes/
+drafts/
+private/
+*.psd
+*.xcf
+*.bak
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
