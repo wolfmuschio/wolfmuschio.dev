@@ -160,6 +160,7 @@ section + section { margin-top: 3.5rem; }
   flex-wrap: wrap;
   gap: 0.5rem 1.5rem;
 }
+.elsewhere li { white-space: nowrap; }
 
 footer.site {
   padding-top: 4rem;
