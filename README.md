@@ -7,7 +7,12 @@ JavaScript, no web fonts, no trackers.
 - `style.css`: the one stylesheet; light and dark follow the system setting.
 - `img/`: the header avatar, the project screenshot and the social sharing card.
 - `favicon.ico`, `apple-touch-icon.png`: the browser-tab and home-screen icons.
-- `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serve files as they are.
+- `robots.txt`, `sitemap.xml`: for search engines. Update the sitemap's `lastmod` when the
+  home page changes, and add a `<url>` for any new page.
+- `.well-known/security.txt`: where to report a security problem (RFC 9116). Its `Expires`
+  date must stay in the future: renew it before **2027-12-01**, at most a year ahead.
+- `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serve files as they are,
+  including `.well-known/`.
 
 GitHub Pages publishes the whole repository, this file included, so nothing private belongs
 here. `.gitignore` keeps notes, drafts and tool folders out by default.

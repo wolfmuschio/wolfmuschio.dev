@@ -1,0 +1,8 @@
+# Security contact for wolfmuschio.dev and the projects it lists (RFC 9116).
+# For a problem in gamestats, its private report form is the quickest route.
+Contact: https://github.com/wolfmuschio/gamestats/security/advisories/new
+Contact: mailto:wolf@wolfmuschio.dev
+Policy: https://github.com/wolfmuschio/gamestats/blob/main/SECURITY.md
+Preferred-Languages: en
+Canonical: https://wolfmuschio.dev/.well-known/security.txt
+Expires: 2027-12-01T00:00:00Z
