@@ -24,4 +24,4 @@ needs the policy changed on both pages. Outbound links send no referrer.
 To preview, open `index.html` in a browser, or serve the folder with any static file server so
 the root-relative links (`/style.css`) resolve.
 
-© 2026 Wolf Muschio. All rights reserved.
+© 2026 Wolf Muschio. All rights reserved: see `LICENSE`.
